@@ -1,1 +1,8 @@
+1. Prerequisites
+Item	Requirement
+Visual Studio	2022 17.14 or later recommended (agent mode and MCP support need a recent build)
+Workloads	.NET desktop development, plus the Dynamics 365 Finance and Operations developer tools on the dev VM
+Copilot license	GitHub Copilot Business/Enterprise (via your GitHub org) or an individual plan
+Azure DevOps	Org and project access (Basic license or higher) with permission to contribute to the repo
+Node.js	v18+ (only if you use the Azure DevOps MCP server)
 
